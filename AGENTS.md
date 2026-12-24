@@ -1,0 +1,2 @@
+# Project guidance
+Teach primitives; release combinations; appreciate diversity; cultivate economy. Do not reward one preferred solution during exploration. Keep area invariant checks separate from strategy evaluation. Never misrepresent irregular shapes as rectangles. Keep child data local by default. Add tests for mathematical operations. Next: draggable cuts, distributive arcs, Hebrew RTL, structural diversity taxonomy, active representation reconstruction, opt-in research event logs and browser tests. See docs/framework.md.
