@@ -1,0 +1,2 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {area,rectangle,regions,completion,empty} from './model.js';
+test('rectangle area',()=>assert.equal(area(rectangle(6,4)),24));test('regions preserve area',()=>{let a=rectangle(6,4);a[0]=0;a[1]=2;assert.equal(regions(a).reduce((n,r)=>n+r.w*r.h,0),23)});test('completion',()=>{let a=rectangle(6,5);for(let i=48;i<54;i++)a[i]=4;assert.equal(completion(a),'5 × 6 − 6 = 24')});test('empty',()=>assert.equal(area(empty()),0));
